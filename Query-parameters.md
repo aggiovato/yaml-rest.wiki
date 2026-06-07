@@ -1,5 +1,3 @@
-# Query Parameters
-
 All query parameters that control yrest behaviour are prefixed with `_`.
 Field filters use the field name directly (with optional operator suffixes).
 
