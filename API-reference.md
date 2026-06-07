@@ -1,5 +1,3 @@
-# API Reference
-
 yrest generates REST endpoints automatically from the collections in your YAML file.
 This page documents every route type, its behaviour and its response shape.
 
