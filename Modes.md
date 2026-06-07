@@ -1,5 +1,3 @@
-# Modes
-
 Modes modify the server's behaviour globally. They can be set via CLI flags
 or in `yrest.config.yml`. Active modes are displayed as badges on `/_about`.
 
