@@ -1,0 +1,1 @@
+@aggiovato/yrest - /configuration
