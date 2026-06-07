@@ -1,5 +1,3 @@
-# Configuration
-
 yrest resolves options from three sources in ascending priority:
 
 ```
