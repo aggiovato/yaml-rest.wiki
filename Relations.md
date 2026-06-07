@@ -1,5 +1,3 @@
-# Relations
-
 yrest supports simple one-to-many relations declared in the `_rel` block
 of your YAML file. Relations power `?_expand`, `?_embed` and nested routes.
 
